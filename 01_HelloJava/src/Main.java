@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hallo, Java!");
+        float x = 3.0f; // Deklaration & Initialisierung
+        x += 1.0f; // Wertzuweisung
     }
 }
